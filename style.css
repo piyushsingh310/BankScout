@@ -1,0 +1,400 @@
+
+
+/* All styling for the FinanceAtlas homepage is defined here */
+
+/* Sets the body and root font family to Inter and a very dark background color */
+body {
+    /*font-family: 'Inter', sans-serif;*/
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #0d0d0d; /* A very dark, almost black color */
+    color: #ffffff; /* White text for contrast */
+    -webkit-font-smoothing: antialiased; /* Smoother font rendering on Mac/iOS */
+    -moz-osx-font-smoothing: grayscale; /* Smoother font rendering on Firefox */
+}
+
+a{
+    text-decoration: none;
+}
+/* Page Container - This centers the content and provides horizontal padding */
+.page-container {
+    max-width: 1280px; /* Equivalent to max-w-7xl in Tailwind */
+    margin: 0 auto; /* Centers the container horizontally */
+    padding: 0 1rem; /* Equivalent to px-4 */
+}
+
+/* Header - Styles the top navigation bar */
+.header {
+    display: flex;
+    justify-content: space-between; /* Aligns items to the start and end of the flex container */
+    align-items: center; /* Vertically centers the items */
+    padding: 1.5rem; 
+    border: 1px solid #03285d; /* A dark gray border */
+    background-image: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+    border-radius: 1rem;
+}
+
+/* Logo and Text Container */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem; /* Equivalent to space-x-3 */
+}
+
+/* Logo Icon */
+.logo-icon {
+    transform : scale(0.2);
+    margin-bottom: -260px;
+    margin-top: -260px;
+    margin-left: -210px;
+    margin-right: -200px;
+}
+
+/* Main Website Title */
+.logo-text {
+    font-size: 1.5rem; /* Equivalent to text-2xl */
+    font-weight: 500; /* Equivalent to font-bold */
+    color: #f3f4f6; /* A very light gray, equivalent to text-gray-100 */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Navigation Links - Hides on small screens and shows on medium screens and up */
+.navbar {
+    display: none;
+    gap: 4rem; /* Equivalent to space-x-8 */
+}
+@media (min-width: 768px) {
+    .navbar {
+        display: flex;
+    }
+}
+
+.search-form{
+    position: relative;
+    margin-left: -30px;
+}
+.search-form input[type="text"] {
+  width: 110%;
+  padding: 0.6rem 2.5rem 0.6rem 0.8rem;
+  border: 1px solid #2f2e2e;
+  border-radius: 15px;
+  font-size: 1rem;
+  background-color: #1c1c1c; /* or any color you want */
+  transition: all 0.1s ease;
+}
+
+.search-form input[type="text"]:hover {
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background-image: linear-gradient(#1c1c1c), 
+                      linear-gradient(90deg, rgb(186, 7, 60), orange, yellow, green, cyan, blue, violet);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    transform: scale(1.05);
+}
+
+.search-form button {
+  position: absolute;
+  right: -65px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.search-form button:hover {
+  color: #0077cc;
+}
+/* Individual Navigation Link */
+.nav-link {
+    color: #9ca3af; /* A shade of gray, equivalent to text-gray-400 */
+    transition-property: color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+}
+.nav-link:hover {
+    color: #f3f4f6; /* Light gray on hover, equivalent to hover:text-gray-100 */
+}
+
+/* Profile Icon Container */
+.profile-icon-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Equivalent to space-x-4 */
+}
+
+/* Profile Icon Link */
+.profile-link {
+    display: flex;
+    align-items: center;
+    color: #9ca3af;
+    transition-property: color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+}
+.profile-link:hover {
+    color: #f3f4f6;
+}
+
+/* Hero Section - The large main banner of the page */
+.hero-section {
+    text-align: center;
+    padding: 5rem 1.5rem; /* Equivalent to py-20 px-6 */
+    border-radius: 1rem; /* Equivalent to rounded-3xl */
+    margin-top: 3rem; /* Equivalent to mt-12 */
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* Equivalent to shadow-2xl */
+    
+    /* Custom gradient for the hero section, similar to the Cursor website's style */
+    background-image: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+}
+
+/* Hero Section Title */
+.hero-title {
+    font-size: 3rem; /* Equivalent to text-5xl */
+    font-weight: 800; /* Equivalent to font-extrabold */
+    letter-spacing: -0.05em; /* Equivalent to tracking-tight */
+    
+    /* Applies a gradient to the text itself */
+    background-image: linear-gradient(to right, #60a5fa, #4f46e5); /* Equivalent to bg-gradient-to-r from-blue-400 to-indigo-600 */
+    color: transparent; /* Makes the text color transparent */
+    -webkit-background-clip: text; /* Clips the background to the shape of the text */
+    background-clip: text; /* Standard property for background clipping */
+    margin-bottom: 1rem; /* Equivalent to mb-4 */
+}
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 4.5rem; /* Equivalent to md:text-7xl */
+    }
+}
+
+/* Hero Section Subtitle */
+.hero-subtitle {
+    margin-top: 1rem; /* Equivalent to mt-4 */
+    font-size: 1.25rem; /* Equivalent to text-xl */
+    color: #9ca3af; /* Equivalent to text-gray-400 */
+    max-width: 42rem; /* Equivalent to max-w-2xl */
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (min-width: 768px) {
+    .hero-subtitle {
+        font-size: 1.5rem; /* Equivalent to md:text-2xl */
+    }
+}
+
+/* Call to Action Button */
+.cta-button {
+    display: inline-block;
+    margin-top: 2rem; /* Equivalent to mt-8 */
+    padding: 0.75rem 2rem; /* Equivalent to px-8 py-3 */
+    background-color: #6366f1; /* A shade of indigo, equivalent to bg-indigo-500 */
+    color: #ffffff;
+    font-weight: 550;
+    border-radius: 1rem; /* Equivalent to rounded-full */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Equivalent to shadow-lg */
+    transition: all 0.2s ease; /* Smooth transition for all properties */
+}
+.cta-button:hover {
+    background-color: #4f46e5; /* Darker indigo on hover, equivalent to hover:bg-indigo-600 */
+    transform: scale(1.05); /* Scales the button up on hover, equivalent to hover:scale-105 */
+}
+
+/* Bank Cards Section */
+.bank-card-section {
+    margin-top: 5rem; /* Equivalent to mt-20 */
+}
+
+/* Section Title */
+.section-title {
+    font-size: 1.875rem; /* Equivalent to text-3xl */
+    font-weight: 700;
+    text-align: center;
+    color: #f3f4f6;
+    margin-bottom: 2.5rem; /* Equivalent to mb-10 */
+}
+
+/* Bank Card Grid Container */
+.bank-card-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr)); /* 1 column on mobile */
+    gap: 2rem; /* Equivalent to gap-8 */
+}
+@media (min-width: 640px) {
+    .bank-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 columns on tablet */
+    }
+}
+@media (min-width: 1024px) {
+    .bank-card-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 columns on desktop */
+    }
+}
+
+/* Individual Bank Card */
+.bank-card {
+    background-color: #111827; /* Dark gray background, equivalent to bg-gray-900 */
+    border-radius: 1rem; /* Equivalent to rounded-3xl */
+    padding: 1.5rem; /* Equivalent to p-6 */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Subtle animation */
+}
+
+/* Card Hover Effect */
+.card-hover-effect:hover {
+    transform: translateY(-8px); /* Moves the card up on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Adds a shadow on hover */
+}
+
+/* Bank Info Container (logo and name) */
+.bank-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* Equivalent to space-x-4 */
+    margin-bottom: 1rem; /* Equivalent to mb-4 */
+}
+
+/* Bank Logo */
+.bank-logo {
+    width: 4rem; /* Equivalent to w-16 */
+    height: 4rem; /* Equivalent to h-16 */
+    border-radius: 0.5rem; /* Equivalent to rounded-2xl */
+}
+
+/* Bank Name */
+.bank-name {
+    font-size: 1.25rem; /* Equivalent to text-xl */
+    font-weight: 700;
+    color: #f3f4f6;
+}
+
+/* Bank Details List */
+.bank-details-list {
+    color: #9ca3af;
+    list-style: none; /* Removes bullet points */
+    padding: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    gap: 0.5rem; /* Equivalent to space-y-2 */
+    font-size: 0.875rem; /* Equivalent to text-sm */
+}
+.bank-details-list li {
+    margin-top: 0.5rem;
+}
+
+/* Detail Label (e.g., "Interest Rate:") */
+.detail-label {
+    font-weight: 700;
+    color: #d1d5db; /* Equivalent to text-gray-200 */
+}
+
+/* View More Button */
+.view-more-btn {
+    margin-top: 1.5rem; /* Equivalent to mt-6 */
+    width: 100%;
+    padding-top: 0.5rem; /* Equivalent to py-2 */
+    padding-bottom: 0.5rem; /* Equivalent to py-2 */
+    background-color: #6366f1; /* Equivalent to bg-indigo-500 */
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 9999px; /* Equivalent to rounded-full */
+    transition: background-color 0.2s ease;
+    border: none;
+    cursor: pointer;
+}
+.view-more-btn:hover {
+    background-color: #4f46e5;
+    border: 2px solid transparent;
+    border-radius: 9999px;
+    background-image: linear-gradient(#4f46e5, #4f46e5), 
+                      linear-gradient(90deg, rgb(186, 7, 60), orange, yellow, green, cyan, blue, violet);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.card-design{
+    margin-top : -50px;
+    margin-bottom: -50px;
+}
+
+.footer{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between; /* Aligns items to the start and end of the flex container */
+    align-items: center; /* Vertically centers the items */
+    padding: 1.5rem; 
+    background-image: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);
+    border-radius: 0.3rem;
+}
+
+.nav-footer{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-left: 100px;
+}
+
+.nav-link-2{
+    color: #7e838c; /* A shade of gray, equivalent to text-gray-400 */
+    transition-property: color;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    margin: 7.5px;
+}
+
+.nav-link-2:hover{
+    color: #d0d7e4;
+}
+
+.ticker-wrapper {
+  width: 500px;              /* Set desired ticker width */
+  margin: 0 auto;            /* Center inside footer */
+  overflow: hidden;          /* Hide overflow scroll */
+  border: 1px solid rgb(7, 19, 157);
+  border-radius: 10px;
+  padding: 10px 0;
+  background: #0e0e0e;
+  margin-right: 50px;
+}
+
+.ticker-track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: tickerScroll 15s linear infinite;
+}
+
+.ticker-track span {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 40px;
+  font-size: 1rem;
+  white-space: nowrap;
+  color: #d0cece;
+}
+
+.ticker-track img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: none;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+.ticker-wrapper:hover {
+  transform: scale(1.5rem);
+  transition: all 0.2s ease;
+}

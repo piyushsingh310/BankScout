@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets the character encoding for the document -->
+    <meta charset="UTF-8">
+    <!-- Ensures the website is responsive on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Sets the title of the web page shown in the browser tab -->
+    <title>FinanceAtlas - Your Bank Guide</title>
+    <!-- Imports the Inter font from Google Fonts for a modern, clean look -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+    <!-- Links to our custom stylesheet for all the website's styling -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+    <!-- The main container for the entire page, centered with some padding -->
+    <div class="page-container">
+        <!-- Navigation Bar -->
+        <header class="header">
+            <!-- Website Logo and Title -->
+            <div class="logo-container">
+                <!-- A placeholder SVG icon for the logo -->
+                 <img src="White_Blue_Y2K_Streetwear_Aesthetic_Logo-removebg-preview.png" alt="Bank It logo" class="logo-icon">
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path> -->
+                </svg>
+                <!-- The main title of the website -->
+                <h1 class="logo-text">BankScout</h1>
+            </div>
+                <form class="search-form" action="/search" method="GET">
+                    <input type="text" name="query" class="search-bar" placeholder="Search banks..." required>
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+                <!-- Navigation Links -->
+                <nav class="navbar">
+                    <a href="#" class="nav-link">About</a>
+                    <a href="#" class="nav-link">Contact</a>
+                    <a href="#" class="nav-link">Investment</a>
+                    <div class="profile-icon-container">
+                    <a href="#" class="profile-link">
+                        Sign in
+                    </a>
+                </div>
+                </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="hero-section">
+                <img src="download-removebg-preview.png" class="card-design">
+            <h2 class="hero-title">
+                Banking your Wealth, And Future
+            </h2>
+            <p class="hero-subtitle">
+                Get a personalized analysis of your finances and find the best banks for your goals.
+            </p>
+            <!-- Call to action button to enter user details -->
+            <a href="#" class="cta-button">
+                Enter Your Details
+            </a>
+        </main>
+
+        <!-- Bank Cards Section -->
+        <section class="bank-card-section">
+            <h3 class="section-title">Featured Indian Banks</h3>
+
+            <!-- Grid container for the bank cards -->
+            <div class="bank-card-grid">
+                
+                <!-- Bank Card 1: HDFC Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/HDB-bb6241fe.png?t=1720244492" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2c5282/ffffff?text=HDFC';" alt="HDFC Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">HDFC Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 3.00%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.25%</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 1994</li>
+                    </ul>
+                    <!-- "View More" button to get more details -->
+                    <button class="view-more-btn" data-bank="HDFC Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 2: ICICI Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/IBN-af38b5c0.png?t=1720244492" onerror="this.onerror=null;this.src='https://placehold.co/64x64/a0aec0/ffffff?text=ICICI';" alt="ICICI Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">ICICI Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.75%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.40%</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 1955</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="ICICI Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 3: State Bank of India -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/SBI-logo.svg/2048px-SBI-logo.svg.png" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=SBI';" alt="SBI Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">SBI</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.70%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.25%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1955</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="State Bank of India">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 4: Kotak Mahindra Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/KOTAKBANK.NS-36440c5e.png?t=1720244492" onerror="this.onerror=null;this.src='https://placehold.co/64x64/4a5568/ffffff?text=KOTAK';" alt="Kotak Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">Kotak Mahindra</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.50%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.00%</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 1985</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="Kotak Mahindra Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 5: Axis Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/AXISBANK.BO-8f59e95b.png?t=1720244490" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2c5282/ffffff?text=AXIS';" alt="AXIS Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">AXIS Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 3.00%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.25%</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 1993</li>
+                    </ul>
+                    <!-- "View More" button to get more details -->
+                    <button class="view-more-btn" data-bank="AXIS Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 6: Yes Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://startinup.up.gov.in/wp-content/uploads/2022/12/yes-bank.png" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2c5282/ffffff?text=YES';" alt="YES Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">YES Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.50%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.85</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 2005</li>
+                    </ul>
+                    <!-- "View More" button to get more details -->
+                    <button class="view-more-btn" data-bank="YES Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 7: BOI -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/BANKINDIA.NS-e3d88e01.png?t=1720244490" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=BOI';" alt="BOI Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">Bank Of India</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.75%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.45%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1906</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="Bank Of India">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 8: Union Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/UNIONBANK.NS-5bba728d.png?t=1720244494" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=UNION';" alt="UNION Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">UNION Bank Of India</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.75%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.60%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1919</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="Union Bank Of India">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 9: Canara Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/CANBK.NS-94324ae3.png?t=1720244491" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=UNION';" alt="Canara Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">Canara Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.90%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.50%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1904</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="Canara Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 10: IDFC bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/IDFCFIRSTB.NS-6c6b4306.png?t=1720244492" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=UNION';" alt="idfc bank" class="bank-logo">
+                        <h4 class="bank-name">IDFC First Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 3.00%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.30%</li>
+                        <li><span class="detail-label">Type:</span> Private</li>
+                        <li><span class="detail-label">Founded:</span> 2015</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="IDFC bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 11: Punjab National Bank -->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://zerocreativity0.wordpress.com/wp-content/uploads/2016/01/pnb-logo.png?w=736" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=UNION';" alt="Punjab National Bank Logo" class="bank-logo">
+                        <h4 class="bank-name">Punjab National Bank</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.70%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.40%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1894</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank="Punjab National Bank">
+                        View More
+                    </button>
+                </div>
+
+                <!-- Bank Card 12: Bank of baroda-->
+                <div class="bank-card card-hover-effect">
+                    <!-- Bank logo and name -->
+                    <div class="bank-info">
+                        <img src="https://companieslogo.com/img/orig/BANKBARODA.NS-6790b239.png?t=1744859630" onerror="this.onerror=null;this.src='https://placehold.co/64x64/2b6cb0/ffffff?text=UNION';" alt=" Bank of baroda Logo" class="bank-logo">
+                        <h4 class="bank-name">Bank Of Baroda</h4>
+                    </div>
+                    <!-- Key bank details -->
+                    <ul class="bank-details-list">
+                        <li><span class="detail-label">Interest Rate:</span> 2.75%</li>
+                        <li><span class="detail-label">FD Rate:</span> 6.8%</li>
+                        <li><span class="detail-label">Type:</span> Government</li>
+                        <li><span class="detail-label">Founded:</span> 1908</li>
+                    </ul>
+                    <!-- "View More" button -->
+                    <button class="view-more-btn" data-bank=" Bank Of Baroda">
+                        View More
+                    </button>
+                </div>
+
+        </section>
+        <footer class="footer">
+            <div class="nav-footer">
+            <a href="#" class="nav-link-2">About</a>
+            <a href="#" class="nav-link-2">Contact</a>
+            <a href="#" class="nav-link-2">Invest</a>
+            <a href="#" class="nav-link-2">Account</a>
+            </div>
+
+            <div class="ticker-wrapper">
+                <div class="ticker-track">
+      <!-- Duplicate items for seamless loop -->
+                    <span><img src="https://companieslogo.com/img/orig/HDB-bb6241fe.png?t=1720244492" alt="HDFC"> HDFC</span>
+                    <span><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/SBI-logo.svg/2048px-SBI-logo.svg.png" alt="SBI"> SBI</span>
+                    <span><img src="https://companieslogo.com/img/orig/KOTAKBANK.NS-36440c5e.png?t=1720244492" alt="KOTAK"> KOTAK</span>
+                    <span><img src="https://companieslogo.com/img/orig/AXISBANK.BO-8f59e95b.png?t=1720244490" alt="AXIS"> AXIS</span>
+                    <span><img src="https://companieslogo.com/img/orig/BANKINDIA.NS-e3d88e01.png?t=1720244490" alt="BOI"> BOI</span>
+                    <span><img src="https://companieslogo.com/img/orig/UNIONBANK.NS-5bba728d.png?t=1720244494" alt="UNION"> UNION</span>
+                    <span><img src="https://companieslogo.com/img/orig/IBN-af38b5c0.png?t=1720244492" alt="ICICI"> ICICI</span>
+                    
+                    <!-- Duplicate again for infinite loop -->
+                    <span><img src="https://logo.clearbit.com/hdfcbank.com" alt="HDFC"> HDFC</span>
+                    <span><img src="https://logo.clearbit.com/onlinesbi.com" alt="SBI"> SBI</span>
+                    <span><img src="https://logo.clearbit.com/kotak.com" alt="KOTAK"> KOTAK</span> 
+                 </div>
+             </div>
+        </footer>
+    </div>
+    
+    <!-- Links to our custom JavaScript file for interactivity -->
+    <script src="script.js"></script>
+
+</body>
+</html>
